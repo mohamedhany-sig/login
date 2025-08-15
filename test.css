@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Archivo Black", sans-serif;
+}
+body {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  background: linear-gradient(87deg, #000000 0%, #2e0303 40%, #4a0000 100%);
+  background-size: 200% 200%;
+  animation: bg ease-in-out 2s;
+}
+@keyframes bg {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.main-container {
+  width: 450px;
+  height: 400px;
+  background-color: rgba(255, 255, 255, 0.1); /* semi-transparent */
+  border: 1px solid #fff;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px); /* for Safari */
+  color: rgb(255, 255, 255);
+  border-radius: 13px;
+  padding: 30px 40px;
+}
+.main-container h1 {
+  font-size: 40px;
+  text-align: center;
+}
+.main-container .input-box {
+  position: relative;
+  width: 100%;
+  height: 50px;
+  margin: 35px 0;
+  box-sizing: content-box;
+}
+.input-box input {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  border: 2px solid rgb(222, 222, 222);
+  border-radius: 40px;
+  font-size: 13px;
+  color: rgb(255, 255, 255);
+  padding: 10px 30px 10px 20px;
+  right: 20px;
+}
+.input-box input::placeholder {
+  color: rgb(255, 255, 255);
+}
+
+.input-box i {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+}
+
+.remember-me-forget {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13;
+  margin: -15px 0 15px;
+}
+.remember-me-forget label input {
+  color: aliceblue;
+  margin-right: 3px;
+}
+.remember-me-forget a {
+  transition: 0.3s ease-in-out;
+  text-decoration: none;
+  color: aliceblue;
+}
+.remember-me-forget a:hover {
+  transition: 0.3s ease-in-out;
+  color: #ab0707;
+  transform: scale(1.08);
+  text-decoration: underline;
+}
+.btn {
+  position: relative;
+  bottom: 9px;
+  width: 100%;
+  height: 45px;
+  background: #fff;
+  outline: none;
+  border: none;
+  border-radius: 40px;
+  box-shadow: #000000;
+  cursor: pointer;
+  font-size: 20px;
+  color: black;
+  font-weight: 400;
+  transition: 0.4s ease-in-out;
+}
+.btn:hover {
+  transition: 0.3s ease-in-out;
+  background: #000000;
+  color: #fff;
+  transform: scale(0.95);
+}
+.reg {
+  font-size: 15px;
+  text-align: center;
+  margin-top: 20px 0 10px;
+}
+.reg a {
+  position: relative;
+  left: 13px;
+  display: inline-block;
+  color: rgb(237, 237, 237);
+  text-decoration: none;
+  font-weight: 800;
+  transition: 0.3s ease-in-out;
+}
+.reg a:hover {
+  transition: 0.3s ease-in-out;
+  color: #ab0707;
+  transform: scale(1.1);
+}
